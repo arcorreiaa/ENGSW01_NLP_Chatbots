@@ -2,7 +2,7 @@
 - DISCENTES:
 - Eduardo Cadiz
 - Luís Felipe
-- Alysson Corrêia
+- Alysson Correia
 
 # Quick general knowledge test 
 - https://notebooklm.link.google/pdI8oY0kOVeV
